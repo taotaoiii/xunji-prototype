@@ -1,0 +1,24 @@
+preview-*.png
+qa.cjs
+qa-onboarding.cjs
+qa-community.cjs
+qa-chat.cjs
+qa-visual.cjs
+qa-assessments.cjs
+qa-journey.cjs
+fresh-*.png
+*.tar.gz
+.DS_Store
+
+qa-market.cjs
+preview-*.jpg
+
+qa-home-question.cjs
+
+qa-access.cjs
+
+# local agent/tool state
+.finesse/
+.openai/
+.taste-skill/
+node_modules/
